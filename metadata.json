@@ -1,0 +1,8 @@
+{
+  "name": "Remix  EduSense AI 3.0",
+  "description": "Predictive AI platform for personalized student learning, risk detection, intelligent tutoring, and automated academic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
